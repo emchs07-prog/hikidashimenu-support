@@ -7,7 +7,7 @@
 <!-- 検索向けの設定（ここから） -->
 <meta name="description" content="デスクトップをダブルクリックすると、カーソルの位置によく使うアプリのメニューが開くランチャー。使い方とよくある質問。">
 <link rel="canonical" href="https://emchs07-prog.github.io/hikidashimenu-support/">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "ひきだしメニュー", "operatingSystem": "macOS", "applicationCategory": "UtilitiesApplication", "description": "デスクトップをダブルクリックすると、カーソルの位置によく使うアプリのメニューが開くランチャー。", "url": "https://emchs07-prog.github.io/hikidashimenu-support/", "author": {"@type": "Person", "name": "Hideki Sato", "url": "https://emchs07-prog.github.io/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "ひきだしメニュー", "operatingSystem": "macOS", "applicationCategory": "UtilitiesApplication", "description": "デスクトップをダブルクリックすると、カーソルの位置によく使うアプリのメニューが開くランチャー。", "url": "https://emchs07-prog.github.io/hikidashimenu-support/", "author": {"@type": "Person", "name": "Hideki Sato", "url": "https://emchs07-prog.github.io/"}, "downloadUrl": "https://apps.apple.com/jp/app/id6835774088"}</script>
 <!-- 検索向けの設定（ここまで） -->
 <style>
   :root {
@@ -175,7 +175,7 @@
     <div class="card"><span class="ic" aria-hidden="true">⌨️</span><h3>開き方は3通り</h3><p>デスクトップでダブルクリック（ホイールボタンの押し込みにも切り替え可）、キーボードの option＋スペース（ほかの組み合わせも選べます）、メニューバーのアイコン。</p></div>
     <div class="card"><span class="ic" aria-hidden="true">➕</span><h3>登録は選ぶだけ</h3><p>「アプリを追加…」で、Mac に入っているアプリを一覧から選ぶだけ。フォルダに入ったアプリも出ます。Finder からアプリや書類をドラッグしても登録できます。</p></div>
     <div class="card"><span class="ic" aria-hidden="true">🗂️</span><h3>分類で整理</h3><p>分類（サブメニュー）と区切り線で整理でき、並べ替えもドラッグで。名前はダブルクリックで好きなものに変えられます。</p></div>
-    <div class="card"><span class="ic" aria-hidden="true">📂</span><h3>フォルダの奥までたどれる<span class="tag">プロ版</span></h3><p>ダウンロードや書類などのフォルダを登録すると、中のファイルや子フォルダをメニューで順にたどって、そのまま開けます。</p></div>
+    <div class="card"><span class="ic" aria-hidden="true">📂</span><h3>フォルダの奥までたどれる<span class="tag">プロ版</span></h3><p>ダウンロードや書類などのフォルダを登録すると、中のファイルや子フォルダをメニューで順にたどって、そのまま開けます。フォルダの中に置いたフォルダのエイリアスも、同じようにたどれます（1.2 から）。</p></div>
     <div class="card"><span class="ic" aria-hidden="true">🌐</span><h3>Web ページもまとめて<span class="tag">プロ版</span></h3><p>よく見るページをメニューに登録できます。サイトのアイコンも表示されます。</p></div>
     <div class="card"><span class="ic" aria-hidden="true">💾</span><h3>外付けドライブの中も<span class="tag">プロ版</span></h3><p>外付けドライブも登録して、中のファイルをメニューでたどれます。外している間は「つながっていません」と分かり、つなぎ直せばそのまま使えます。</p></div>
     <div class="card"><span class="ic" aria-hidden="true">⚙️</span><h3>システム設定を直接開く<span class="tag">プロ版</span></h3><p>「プリンタとスキャナ」「ディスプレイ」「サウンド」など、よく使う設定の画面をメニューから直接開けます。</p></div>
@@ -223,7 +223,7 @@
       <li>ログインしたら自動で起動</li>
     </ul></div>
     <div class="card paid"><h3>プロ版<span class="price">買い切り</span></h3><ul>
-      <li>フォルダの中身をメニューでたどって開く</li>
+      <li>フォルダの中身をメニューでたどって開く（フォルダのエイリアスも）</li>
       <li>Web ページの登録（サイトのアイコン付き）</li>
       <li>システム設定の画面の登録（プリンタとスキャナ、ディスプレイ、サウンドなど）</li>
       <li>アプリの名前が変わる更新のあと、新しい版への差し替えを提案</li>
@@ -240,6 +240,8 @@
     <details><summary>デスクトップをクリックすると、ウインドウが画面の端に下がってしまいます</summary><div class="a"><p>macOS のステージマネージャの動きです。ステージマネージャがオンのあいだは、壁紙をクリックするとウインドウが出入りします。気になるときは、編集画面の「ステージマネージャの設定を開く…」からシステム設定を開き、オフにしてください。キーボードの option＋スペースで開く方法もあります。</p></div></details>
     <details><summary>ダブルクリック以外の開き方に変えられますか？</summary><div class="a"><p>編集画面の「ランチャーの開き方」で変えられます。デスクトップでのダブルクリックのほか、マウスのホイールボタンの押し込み、キーボード（option＋スペース。ほかの組み合わせも選べます）、メニューバーのアイコンから開けます。</p></div></details>
     <details><summary>ダブルクリックしてからメニューが出るまでを、短くできますか？</summary><div class="a"><p>編集画面の「ダブルクリックでメニューを出すとき」で「すぐ出す」を選んでください。はじめは「少し待ってから出す（0.5 秒）」になっています。「すぐ出す」では、デスクトップのアイコンをダブルクリックして開いたときに、メニューが一瞬見えることがあります。</p></div></details>
+    <details><summary>あちこちのフォルダのエイリアスを1つのフォルダに集めています。メニューでその先までたどれますか？</summary><div class="a"><p>プロ版でたどれます（1.2 から）。エイリアスを集めたフォルダを登録すると、エイリアスも普通のフォルダと同じく、メニューで中へたどれます。</p><p>ただし、エイリアスの先が登録していない場所にあるときは、初めて開いたときに一度だけ許可が要ります。Mac の保護の仕組み（サンドボックス）で、登録した場所の外は、許可が無いと中を見られないためです。</p><ol><li>メニューでエイリアスを開くと「中身を見るには、アクセスの許可が必要です」と出ます。その下の「このフォルダへのアクセスを許可…」を選びます。</li><li>フォルダを選ぶ画面が、エイリアスの先のフォルダを開いた状態で出ます。そのまま右下の「許可」を押します。</li><li>もう一度メニューで開くと、中身が並びます。次からは許可は要りません。</li></ol><p>フォルダを選ぶ画面でホームフォルダ（家の形のアイコンのフォルダ）を選んで「許可」すると、ホームの中にあるエイリアスは、まとめてたどれるようになります。</p></div></details>
+    <details><summary>登録したフォルダを、サブメニューにせず、選んだらすぐ開くようにできますか？</summary><div class="a"><p>できます。編集画面の一覧でそのフォルダを選び、一覧のすぐ下の「選んだフォルダの中身をサブメニューで表示する」のチェックを外してください（1.2 から）。一覧でフォルダの行を右クリックし、「中身をサブメニューで表示」を選んでも切り替えられます。</p></div></details>
     <details><summary>登録した外付けドライブの項目が灰色になっています</summary><div class="a"><p>ドライブがつながっていない状態です。つなぎ直してからメニューを開くと、そのまま使えます。登録し直す必要はありません。</p></div></details>
     <details><summary>メニューの項目に「？」の印が付き、「見つかりません」と出ます</summary><div class="a"><p>登録したアプリや書類が、移動または削除された状態です。アプリの更新で名前が変わった場合（例:「〇〇 2026」から「〇〇 2027」）、プロ版では新しい版を探して差し替えを提案します。編集画面で項目を削除して、登録し直すこともできます。</p></div></details>
     <details><summary>Mac にログインしたときに、自動で起動できますか？</summary><div class="a"><p>編集画面の「Mac にログインしたら自動で起動する」にチェックを付けてください。</p></div></details>
