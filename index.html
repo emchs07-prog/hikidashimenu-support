@@ -69,7 +69,7 @@
               background:color-mix(in srgb, var(--accent) 14%, transparent); }
   .card h3 { font-size:1.06rem; margin:12px 0 6px; line-height:1.5; }
   .card p { margin:0; color:var(--mute); font-size:.94rem; }
-  .card .tag { display:inline-block; font-size:.72rem; font-weight:700; color:var(--accent2); margin-left:6px; vertical-align:2px; }
+  .card .tag, .faq .tag { display:inline-block; font-size:.72rem; font-weight:700; color:var(--accent2); margin-left:6px; vertical-align:2px; }
   .codes { display:flex; flex-wrap:wrap; justify-content:center; gap:8px; margin:28px 0 0; padding:0; list-style:none; }
   .codes li { font-family:Menlo, ui-monospace, monospace; font-size:.85rem; background:var(--code); color:var(--codetext); border-radius:8px; padding:4px 12px; }
   /* 画面 */
@@ -179,6 +179,7 @@
     <div class="card"><span class="ic" aria-hidden="true">🌐</span><h3>Web ページもまとめて<span class="tag">プロ版</span></h3><p>よく見るページをメニューに登録できます。サイトのアイコンも表示されます。</p></div>
     <div class="card"><span class="ic" aria-hidden="true">💾</span><h3>外付けドライブの中も<span class="tag">プロ版</span></h3><p>外付けドライブも登録して、中のファイルをメニューでたどれます。外している間は「つながっていません」と分かり、つなぎ直せばそのまま使えます。</p></div>
     <div class="card"><span class="ic" aria-hidden="true">⚙️</span><h3>システム設定を直接開く<span class="tag">プロ版</span></h3><p>「プリンタとスキャナ」「ディスプレイ」「サウンド」など、よく使う設定の画面をメニューから直接開けます。</p></div>
+    <div class="card"><span class="ic" aria-hidden="true">🎨</span><h3>アイコンの色を選べる<span class="tag">1.4 から</span></h3><p>メニューバーのアイコンの色を、黄色・白黒・オレンジ・緑・赤・ピンク・紫の7つから選べます。白黒は、メニューバーの明るさに合わせて白か黒になります。</p></div>
   </div>
 </div></section>
 
@@ -220,6 +221,7 @@
       <li>カーソルの位置にメニューを開く（3通りの開き方）</li>
       <li>アプリ・書類・フォルダの登録</li>
       <li>分類（サブメニュー）・区切り線・並べ替え・名前の変更</li>
+      <li>メニューバーのアイコンの色を選ぶ<span class="tag">1.4 から</span></li>
       <li>ログインしたら自動で起動</li>
     </ul></div>
     <div class="card paid"><h3>プロ版<span class="price">買い切り</span></h3><ul>
@@ -246,6 +248,7 @@
     <details><summary>登録したフォルダを、サブメニューにせず、選んだらすぐ開くようにできますか？</summary><div class="a"><p>できます。編集画面の一覧でそのフォルダを選び、一覧のすぐ下の「選んだフォルダの中身をサブメニューで表示する」のチェックを外してください。一覧でフォルダの行を右クリックし、「中身をサブメニューで表示」を選んでも切り替えられます。</p></div></details>
     <details><summary>登録した外付けドライブの項目が灰色になっています</summary><div class="a"><p>ドライブがつながっていない状態です。つなぎ直してからメニューを開くと、そのまま使えます。登録し直す必要はありません。</p></div></details>
     <details><summary>メニューの項目に「？」の印が付き、「見つかりません」と出ます</summary><div class="a"><p>登録したアプリや書類が、移動または削除された状態です。アプリの更新で名前が変わった場合（例:「〇〇 2026」から「〇〇 2027」）、プロ版では新しい版を探して差し替えを提案します。編集画面で項目を削除して、登録し直すこともできます。</p></div></details>
+    <details><summary>メニューバーのアイコンの色を変えられますか？<span class="tag">1.4 から</span></summary><div class="a"><p>無料で変えられます。編集画面の下のほうにある「メニューバーのアイコンの色」で、黄色・白黒・オレンジ・緑・赤・ピンク・紫から選んでください。選ぶとすぐに変わります。はじめは黄色です。</p><p>「白黒」を選ぶと、メニューバーの明るさに合わせて、自動で白か黒になります。</p></div></details>
     <details><summary>Mac にログインしたときに、自動で起動できますか？</summary><div class="a"><p>編集画面の「Mac にログインしたら自動で起動する」にチェックを付けてください。</p></div></details>
     <details><summary>アクセシビリティなどの許可は要りますか？</summary><div class="a"><p>要りません。デスクトップでのマウスの押し下げだけを見ていて、キー入力やほかのアプリの中身は見ません。登録したファイルやフォルダは、登録したものだけを開けるよう、Mac の保護の仕組み（サンドボックス）の中で扱います。</p></div></details>
     <details><summary>通信はしますか？</summary><div class="a"><p>Web ページを登録したときだけ、そのサイトのアイコンを取りに行きます。ほかの通信はせず、データも集めません。</p></div></details>
